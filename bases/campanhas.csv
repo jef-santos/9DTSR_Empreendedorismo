@@ -1,0 +1,31 @@
+Campanha_ID,Frente,Tipo,Canal,Data,Prioridade
+C1,Maquininhas,Cross-sell,WhatsApp,2025-09-10,7
+C2,Seguros,Crise,Email,2025-09-09,7
+C3,Seguros,Informacional,WhatsApp,2025-09-09,1
+C4,Crédito PJ,Crise,Email,2025-09-14,14
+C5,Crédito Consignado,Informacional,WhatsApp,2025-09-09,8
+C6,Investimentos,Cross-sell,Email,2025-09-10,5
+C7,Crédito PJ,Cross-sell,Email,2025-09-09,4
+C8,Crédito Consignado,Informacional,WhatsApp,2025-09-09,6
+C9,Investimentos,Cross-sell,WhatsApp,2025-09-08,4
+C10,Conta Digital,Crise,Email,2025-09-10,11
+C11,Conta Digital,Cross-sell,WhatsApp,2025-09-12,12
+C12,Investimentos,Melhoria,WhatsApp,2025-09-12,7
+C13,Maquininhas,Informacional,WhatsApp,2025-09-14,15
+C14,Crédito Consignado,Informacional,WhatsApp,2025-09-09,12
+C15,Conta Digital,Melhoria,Email,2025-09-10,5
+C16,Crédito PJ,Cross-sell,WhatsApp,2025-09-09,2
+C17,Investimentos,Informacional,Email,2025-09-08,9
+C18,Investimentos,Informacional,Email,2025-09-11,12
+C19,Maquininhas,Informacional,Email,2025-09-10,4
+C20,Investimentos,Informacional,WhatsApp,2025-09-14,7
+C21,Seguros,Cross-sell,WhatsApp,2025-09-11,10
+C22,Crédito Consignado,Informacional,WhatsApp,2025-09-09,14
+C23,Conta Digital,Informacional,Email,2025-09-09,14
+C24,Crédito PJ,Cross-sell,Email,2025-09-14,15
+C25,Investimentos,Informacional,Email,2025-09-09,1
+C26,Investimentos,Informacional,Email,2025-09-12,15
+C27,Maquininhas,Crise,Email,2025-09-12,15
+C28,Crédito Consignado,Informacional,Email,2025-09-14,9
+C29,Maquininhas,Informacional,Email,2025-09-12,5
+C30,Crédito PJ,Cross-sell,WhatsApp,2025-09-08,5
